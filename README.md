@@ -10,6 +10,15 @@
 [![check-abap2UI5](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fabap2UI5-addons%2Frange-filter%2Fbadges%2Fcheck-abap2ui5.json)](https://github.com/abap2UI5-addons/range-filter/actions/workflows/ci.yaml)
 [![abap2UI5](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fabap2UI5-addons%2Frange-filter%2Fbadges%2Fabap2ui5.json)](https://github.com/abap2UI5-addons/range-filter/actions/workflows/ci.yaml)
 
+> [!WARNING]
+> **Deprecated - superseded by [ui-toolkit](https://github.com/abap2UI5-addons/ui-toolkit).**
+> range-filter is no longer developed. ui-toolkit combines popups, layout-management
+> and range-filter in one addon, with names of its own: `z2ui5_cl_sel_*`, table `z2ui5_t_13` here are
+> `z2ui5_cl_utk_var_*`, table `z2ui5_utk3` (package `src/03`) there. Both can stay installed side by side; switch an app when you
+> are ready - see
+> [Switching from layout-management, popups or range-filter](https://github.com/abap2UI5-addons/ui-toolkit#switching-from-layout-management-popups-or-range-filter).
+> Saved data is not migrated. New apps should use ui-toolkit.
+
 **Select-options with saved variants for your abap2UI5 apps - generated from a table name or your data.**
 You pass a database table name or an internal table; range-filter builds
 one select-option per field, lets the user enter ranges in a popup, and saves
